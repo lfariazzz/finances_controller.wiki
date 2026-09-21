@@ -1,4 +1,4 @@
-# Decisões técnicas:
+# Decisões técnicas
 
 - Front em html, css e js com posterior refatoração para next.js/react
 - Back em python
